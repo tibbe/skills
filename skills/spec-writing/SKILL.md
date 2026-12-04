@@ -126,7 +126,37 @@ Once done, call the Skill tool with "spec-review" to review the text.
 
 ## Plain English
 
-Write by the writing rules of ASD-STE100 Simplified Technical English.
+Write by the writing rules of ASD-STE100 Simplified Technical English. In
+particular:
+
+- **Pronouns.** Ensure that a pronoun clearly refers to its antecedent (the
+  noun that it's replacing). Only use a pronoun after you've introduced the
+  noun in the same sentence, list item or table cell. A heading, a table
+  header or a label doesn't introduce the noun. Place the pronoun as close as possible to the referring noun. In
+  general, if more than five words separate your noun from your pronoun,
+  consider repeating the noun instead of using the pronoun. If you introduce a
+  second noun between your noun and your pronoun, reuse your noun instead of
+  using a pronoun. In many cases, it's best to follow a demonstrative pronoun
+  (like "this" and "these") with a noun: "Set this value to true", not "Set
+  this to true".
+- **Articles.** When applicable, use an article or a demonstrative adjective
+  before a noun.
+- **Helper words.** Use helper words, such as "then", "that" and "of", to
+  avoid ambiguity.
+- **Terms.** Do not use different technical names for the same thing. If you
+  use a particular term for a concept in one place, then use that exact same
+  term elsewhere, including the same capitalization. Don't use the same word
+  to mean different things.
+- **Active voice.** Use the active voice as much as possible in descriptive
+  writing. Make clear who's performing the action.
+- **"-ing" forms.** Avoid participles and gerunds (that is, verbing) when
+  possible. Verbing can be less direct and ambiguous. Consider replacing
+  "using" with "by using", "that use" (or "that uses"), or "you use" as
+  appropriate.
+- **"Only".** Place a word like "only" immediately before the word or phrase
+  that it relates to: "Request only one token", not "Only request one token".
+- **Sentence length.** Write short sentences: no more than 20 words in
+  instructions (procedures) and 25 words in descriptive texts.
 
 ## Document structure
 
@@ -406,9 +436,9 @@ in a component, say it in the first of these forms that fits:
    ```
 
 A slot can hold another component. Where what fills a slot differs from one use
-to the next, the component leaves the slot to its uses, and each use names the
-component that fills it, such as a fact row in `components.md` and a use of it
-on a screen:
+to the next, the component leaves the slot to the uses of the component, and
+each use names the component that fills it, such as a fact row in
+`components.md` and a use of it on a screen:
 
 ```md
 - **Fact row.** A row that holds the label at its start and the value at its
