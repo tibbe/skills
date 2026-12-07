@@ -122,8 +122,10 @@ reports they return.
 - The diff command and commit list.
 - The spec's paths, as above, **plus the Writing tests from step 2** pasted
   in full.
-- The brief: "Call the Skill tool for 'spec-writing' for its 'Plain English',
-  'Document structure' and 'The UI'. Report, per file/clause where relevant,
+- The brief: "Call the Skill tool for 'spec-writing' for its 'Plain English'
+  and 'Document structure'. When the diff touches anything that its 'The UI'
+  lists, also read its `references/ui.md`, which holds 'The UI' in full.
+  Report, per file/clause where relevant,
   (a) every place the diff departs from 'Plain English', 'Document structure'
   or 'The UI': cite the rule and quote the clause; and (b) any possibly
   implied clause you spot: name the sign, quote the clause and the decision it
