@@ -186,6 +186,8 @@ Write clear, natural prose that is easy to parse on the first read:
   use `"it"` for two different nouns in the same sentence, and follow `"this"`
   or `"that"` with a noun when referring back to a whole clause (`"this
   check"`, not bare `"this"`).
+- **American English.** Use American English spelling (`"behavior"`,
+  `"canceled"`, `"labeled"`, `"judgment"`).
 
 ## Document structure
 
