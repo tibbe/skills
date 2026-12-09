@@ -8,83 +8,84 @@ disable-model-invocation: true
 
 # Stabilize spec
 
-A stable spec settles the next case without an edit. When the same areas keep
-needing clarification, the cause is usually in how the spec is written or how
-the feature is conceived, not in the cases themselves. Find those causes from
-the spec's history, and propose what would remove them.
+A stable spec settles new cases without needing another edit. When the same
+areas repeatedly require clarification, the root cause usually lies in how the
+spec is structured or how a feature is designed, not in the individual edge
+cases. Trace that history to find the underlying causes and propose changes
+that eliminate them.
 
-First call the Skill tool for "spec-writing". It says where the spec lives and
-how its areas are laid out, and its rules are the ones your proposals follow.
+Start by calling the Skill tool with "spec-writing": it defines where the spec
+files live, how areas are organized, and the writing and structural rules your
+proposals must follow.
 
 ## Process
 
 ### 1. Gather the evidence
 
-The evidence is the spec's history of clarification: every issue, open and
-closed, that asked what the spec means or reported a gap in it, and the git
-history of the spec files. When the user names where clarifications are kept,
-or an area to look at, start there. Otherwise find them: look
-for how the project marks a question for a person, issues and pull requests
-that quote or link the spec, and the spec edits that answered a question. Read
-every one, and the spec text it touches as it stands in the working tree.
+Collect the spec's clarification history from two sources: open and closed
+issues or pull requests that asked what the spec meant or reported a gap, and
+the git log of the spec files themselves. If the user specifies where
+clarifications are tracked or which area to focus on, start there. Otherwise
+locate them yourself: look for labels or conventions used to escalate questions
+to humans, issues and pull requests that quote or link to the spec, and commits
+that edited the spec to answer a question. Read each one alongside the current
+spec text in the working tree.
 
-For each clarification, note the area it touches and its outcome: the spec
-changed, it closed without a change, or it fixed text that had gone stale.
+For each clarification, record the area it touches and its outcome: whether it
+changed the spec, closed without a spec change, or merely updated stale text.
 
-Set aside the clarifications caused by how they were filed rather than by the
-spec, such as a run of issues closed without a change that stops when the
-process that files them changed. Without this, an area can look fragile when it
-isn't.
-
-Done when every clarification has an area and an outcome, and the noise is set
-aside with its reason.
+Done when every clarification is mapped to an area and an outcome.
 
 ### 2. Find the causes
 
-For each area with clarifications, and each cluster of them about one concept,
-look for these causes:
+Group clarifications by area and by concept, then check each cluster against
+these common causes:
 
-- **A list where a rule belongs.** A decision enumerates cases, or grew a case
-  with each clarification. Propose the rule the cases follow, as spec-writing's
-  "State the rule, not its cases" describes, and check that every listed case
-  and the next one follow from it. The rule can be a convention, such as "every
-  duration a command takes is written the way the settings write it".
-- **A restatement.** A fact decided in one area is repeated in another and has
-  drifted from it, or will. Propose stating it once and referring to it.
-- **A rule with no home.** Pretend the whole spec is one document: where would
-  the decision sit? When the answer is a chapter that doesn't exist, propose it
-  as a new area, and test it: map every decision that would move into it, and
-  report the overlaps, the gaps and the terms used in two senses that the
-  mapping turns up.
-- **A poorly conceived feature.** Several clarifications circle one concept,
-  and each fix patched where the trouble showed instead of its cause, or broke
-  one of the spec's principles. Ask what really drives the need: list every
-  decision that relies on the concept, and find which of them need the property
-  that causes the trouble. Then use the prior-art skill to find a design
-  without it.
-- **Hidden state.** The product keeps state outside the facts its platform
-  designed to hold it, and parses it back, such as text in comments or names.
-  Propose deriving it from facts the platform keeps, or a change in the process
-  that makes it unneeded.
+- **A list where a rule belongs.** A section enumerates individual cases and
+  grows a new branch with every clarification. Propose a general rule that
+  covers them (following "State the rule, not its cases" in "spec-writing"),
+  and verify that every existing case (plus the next plausible edge case)
+  follows from it. A rule can also be a cross-cutting convention, such as "CLI
+  flags accept durations in the same format as configuration files".
+- **Duplicated rules.** A behavior decided in one area is restated in another,
+  and the two copies have drifted apart (or eventually will). Propose keeping
+  the rule in one authoritative place and linking to it from elsewhere.
+- **A rule with no home.** Imagine the entire spec as a single document and ask
+  where this decision naturally belongs. If the answer is a chapter that
+  doesn't exist yet, propose a new area and test the fit: list every existing
+  rule that would move into it, and surface any overlaps, gaps or conflicting
+  uses of the same term that show up when you bring them together.
+- **A poorly conceived feature.** Multiple clarifications keep circling the
+  same concept, and each fix patches a symptom rather than the design (or bends
+  one of the product's core principles). Step back to the real user need: list
+  every rule that depends on the concept, isolate which ones actually require
+  the troublesome property, and call the Skill tool with "prior-art" to find a
+  cleaner design without it.
+- **Hidden state.** The product encodes structured state into free-form fields
+  never meant to carry it (such as parsing state back out of comments or
+  titles). Propose deriving that state from structured fields the platform
+  already provides, or changing the workflow so the extra state isn't needed.
 
-Done when every clarification is explained by a cause, or marked as a one-off
-decision the spec rightly left to be asked.
+Done when every clarification is tied to an underlying cause, or marked as a
+genuine one-off product choice that rightly needed a user decision.
 
 ### 3. Walk the flows
 
-Write out one or two whole journeys through the product as the spec would read
-with your proposals: each step, who acts, and the state after it. Note every
-contradiction or gap the walk exposes.
+Trace one or two end-to-end journeys through the product assuming your proposed
+changes were adopted: list each step, who performs it, and the resulting state.
+Flag any contradiction or unhandled gap that the walkthrough uncovers.
 
 ## Output
 
-Report, without editing the spec:
+Report the following **without editing the spec files**:
 
-- the clarifications by area and outcome, with the noise set aside and why;
-- each cause, with the clarifications that show it, the proposal written as
-  the decision text, and what it settles;
-- what the walk through the flows exposed;
-- the order you'd decide them in.
+- **Clarification summary**: clarifications grouped by area and outcome.
+- **Causes and proposals**: each diagnosed cause, the clarifications that point
+  to it, draft spec text for the proposed rule or redesign, and which cases the
+  proposal settles.
+- **Flow walkthrough**: the traced end-to-end flows and any gaps or
+  contradictions they exposed.
+- **Recommended order**: the sequence in which to tackle the decisions.
 
-When the user picks a proposal, decide and write it with the spec-writing
-skill.
+Once the user chooses a proposal to adopt, finalize and write it with
+"spec-writing".
