@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tibbe-skills",
+  "version": "1.0.0",
+  "description": "Skills for spec-driven development: decide what the product does, write it down in a spec, and keep the spec consistent as it grows.",
+  "author": "Johan Tibell",
+  "repository": "https://github.com/tibbe/skills"
+}
