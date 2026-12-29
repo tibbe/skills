@@ -6,7 +6,8 @@ description:
 disable-model-invocation: true
 ---
 
-Call the Skill tool three times, for "grilling", "domain-modeling", and
-"spec-writing". Record architecturally significant decisions as "spec-writing"
-says, not as ADRs. In every round, research the prior art of every question you
-ask, as "spec-writing" says.
+Read [references/grilling.md](./references/grilling.md) and
+[references/domain-modeling.md](./references/domain-modeling.md), and call the
+Skill tool for "spec-writing". Record architecturally significant decisions as
+"spec-writing" says, not as ADRs. In every round, research the prior art of
+every question you ask, as "spec-writing" says.
