@@ -104,9 +104,9 @@ committing it. Check every item:
    match the component spec and design system.
 2. **Chrome consistency**: the outer canvas, header, section labels and stages
    follow the exact spec-sheet chrome values above.
-3. **Visual defects**: no clipped or overlapping text, missing icons, broken
-   styles, invisible modals, awkward whitespace or unreadable dark-mode
-   contrast.
+3. **Visual defects**: no clipped or overlapping text, clipped shadows or
+   borders, missing icons, broken styles, invisible modals, awkward whitespace
+   or unreadable dark-mode contrast.
 4. **Clarity**: a human reading the component's prose alongside the image can
    immediately tell how it looks and verify whether it matches intent.
 
