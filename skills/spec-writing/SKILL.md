@@ -27,7 +27,7 @@ does by updating the spec, and builders write and change the code to match it.
 │       ├── design_system.md  ← the design system the UI follows
 │       ├── components.md     ← custom components shared across screens
 │       ├── architecture.md   ← architecturally significant decisions
-│       └── visuals/          ← screen sketches, as images or HTML
+│       └── visuals/          ← component and screen visuals
 └── src/
 ```
 
