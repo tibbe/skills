@@ -19,7 +19,10 @@ Create a standalone HTML file wrapping the entire spec sheet in `#canvas`.
   themes render on the same sheet.
 - **Overlays and modals.** Components that default to hidden or render in a top
   layer (such as `<dialog>` modals, drawers or tooltips) must be forced into
-  their visible open state inside a relative `.spec-stage` container.
+  their visible open state inside a relative `.spec-stage` container. Ensure
+  the forced-open overlay wrapper allows `overflow: visible` (with enough
+  surrounding padding inside `.spec-stage`) so elevation shadows and focus
+  rings are not clipped to the overlay's bounding box.
 
 ## Chrome stylesheet
 
