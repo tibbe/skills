@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spec visuals"
+  short_description: "Generate illustrative PNG spec sheets for UI components"
+
+policy:
+  allow_implicit_invocation: true

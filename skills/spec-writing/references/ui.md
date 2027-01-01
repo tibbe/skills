@@ -125,11 +125,12 @@ stays constant). Then list each element in order using the formats under
 the layout divides the screen into named regions, group the elements under each
 region's name.
 
-A screen can link to visual sketches (images or HTML files under `visuals/`)
-illustrating specific states or window size classes. Name sketch files
-`<screen>-<state>-<size-class>`, such as `inbox-empty-compact.png`. Sketches
-are illustrative examples only; if a sketch disagrees with the spec text, the
-spec wins.
+A screen can link to visual sketches (images under `visuals/`) illustrating
+specific states or window size classes. Name sketch files
+`<screen>-<state>-<size-class>.png`, such as `inbox-empty-compact.png`, and
+call the Skill tool with "spec-visuals" to render them. Sketches are
+illustrative examples only; if a sketch disagrees with the spec text, the spec
+wins.
 
 ## shell.md
 
@@ -232,7 +233,15 @@ screen rather than in `components.md`.
 
 ## <Component>
 
+![<Component>](visuals/<component>.png)
+
 <Appearance, using the formats under "Describing UI elements".>
 
 <Interaction behavior.>
 ```
+
+When adding or changing a custom component, call the Skill tool with
+"spec-visuals" to generate or update its illustrative PNG under `visuals/`
+(named `<component>.png`, such as `heading.png`). Like screen sketches,
+component visuals are illustrative examples only; if an image disagrees with the
+spec text, the spec wins.

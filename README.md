@@ -28,6 +28,9 @@ marketplace.
   product spec since a fixed point, or the uncommitted ones: does the changed
   text hold with the rest of the spec and follow the rules of spec-writing?
   Runs the review in a sub-agent and reports findings for a person to judge.
+- [**spec-visuals**](skills/spec-visuals/SKILL.md): Generate illustrative PNG
+  spec sheets for UI components (and screens) defined in a product spec so a
+  reader can see how the UI looks without picturing it from prose alone.
 - [**stabilize-spec**](skills/stabilize-spec/SKILL.md): Find why a product spec
   keeps needing clarification, and propose the rules and redesigns that would
   make it stable.
